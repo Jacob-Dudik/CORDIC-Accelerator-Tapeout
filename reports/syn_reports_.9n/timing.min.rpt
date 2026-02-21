@@ -1,0 +1,419 @@
+ 
+****************************************
+Report : timing
+        -path end
+        -delay min
+        -nworst 2
+        -max_paths 200
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 15:35:56 2024
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: NCCOM   Library: tcbn65gplustc
+Wire Load Model Mode: Inactive.
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+async_rst_0/rff1_reg/SDN (DFSNQD1)
+                                    0.12 r *          0.07         0.04
+async_rst_0/rst_reg/SDN (DFSNQD2)
+                                    0.12 r *          0.07         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[44]/CDN (DFCSNQD1)
+                                    0.16 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[45]/CDN (DFCSNQD1)
+                                    0.16 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[11]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[47]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[10]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[7]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[46]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[43]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[41]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[49]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[8]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[12]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[9]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[6]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[48]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[30]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[40]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[5]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[29]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[3]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[39]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[42]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[44]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[31]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[13]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[33]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.05
+cordic_monitor_0/misr_0/r_misr_data_reg[28]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[4]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[26]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[16]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[11]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[38]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[32]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[15]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[27]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[1]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[45]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[43]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[46]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[7]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[10]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[25]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[49]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[37]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[34]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[19]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[47]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[2]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[9]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[14]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[36]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[6]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[35]/CDN (DFCSNQD1)
+                                    0.17 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[40]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+async_rst_0/rst_reg/D (DFSNQD2)     0.10 f *          0.04         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[22]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[17]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[41]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[29]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[30]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[31]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[20]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[48]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[26]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[18]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[12]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[5]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[13]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[8]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[24]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[38]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[1]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[3]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[42]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[23]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[2]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[44]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[15]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[4]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[44]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[39]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[11]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[43]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[7]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[47]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[28]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[16]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.06
+cordic_monitor_0/misr_0/r_misr_data_reg[45]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[45]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[9]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.06
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[20]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[10]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[8]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[43]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[21]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[27]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[49]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[33]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[46]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[46]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[6]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[10]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[48]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[0][z][3]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[0][z][10]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[0][z][12]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[25]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[6]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[29]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[30]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][4]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[1][z][5]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[0][z][11]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[40]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][13]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[1][z][2]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[0][z][5]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[7]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[0][z][7]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[0][z][8]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[31]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[11]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][11]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[1][z][12]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[41]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][14]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[32]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[5]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[47]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][9]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[22]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_top_5/s_latch_reg[1][z][10]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[12]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[0][z][6]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[8]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[17]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[49]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[35]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_top_5/s_latch_reg[0][z][14]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[13]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][6]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[29]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[12]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][15]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[3]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[0][z][9]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_top_5/s_latch_reg[0][z][4]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[9]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[31]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+async_rst_0/rst_reg/D (DFSNQD2)     0.09 r *          0.02         0.07
+cordic_top_5/s_latch_reg[1][z][7]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[41]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[39]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[33]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[5]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[14]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[30]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[27]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[26]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[36]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[1]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[15]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[42]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[40]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[26]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][8]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[4]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_top_5/s_latch_reg[0][z][13]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[18]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[3]/SDN (DFCSNQD1)
+                                    0.14 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[19]/CDN (DFCSNQD1)
+                                    0.18 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[38]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][3]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[28]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[27]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[32]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[39]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[33]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[36]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[32]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[42]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[16]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][1]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[34]/CDN (DFCSNQD1)
+                                    0.19 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[25]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[13]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[28]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[34]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[16]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[15]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[38]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[37]/CDN (DFCSNQD1)
+                                    0.19 r *          0.12         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[17]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[37]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_top_5/s_latch_reg[1][z][0]/D (DFKCNQD1)
+                                    0.10 f *          0.03         0.07
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[18]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[1]/SDN (DFCSNQD1)
+                                    0.15 r *          0.08         0.07
+cordic_monitor_0/misr_0/r_misr_data_reg[48]/SDN (DFCSNQD1)
+                                    0.15 r *          0.07         0.07
+
+1

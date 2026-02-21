@@ -1,0 +1,93 @@
+ 
+****************************************
+Report : area
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 15:35:56 2024
+****************************************
+
+Library(s) Used:
+
+    tcbn65gplustc (File: /tools/pdk/designkits/tsmc/tsmc65gp/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn65gplus_200a/tcbn65gplustc.db)
+
+Number of ports:                         2725
+Number of nets:                         13401
+Number of cells:                        11158
+Number of combinational cells:          10088
+Number of sequential cells:              1034
+Number of macros/black boxes:               0
+Number of buf/inv:                       2700
+Number of references:                      23
+
+Combinational area:              19602.720335
+Buf/Inv area:                     3330.360130
+Noncombinational area:            7801.919849
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 27404.640185
+Total area:                 undefined
+
+Core Area:                     55507
+Aspect Ratio:                 1.0017
+Utilization Ratio:            0.4937
+
+
+The above information was reported from the logical library. The following are from the physical library:
+
+  Total moveable cell area: 27404.6
+  Total fixed cell area: 0.0
+  Total physical cell area: 27404.6
+ Core area: 0.000, 0.000, 235.400, 235.800
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  ---------------------------------------------------------
+cordic_wrapper_5                  27404.6402    100.0    626.0400     0.0000  0.0000  cordic_wrapper_5
+async_rst_0                          20.5200      0.1      3.2400    17.2800  0.0000  async_reset
+cordic_driver_0                    1120.6800      4.1     14.4000    15.8400  0.0000  pseudo_rand_num_gen_DATA_WIDTH49
+cordic_driver_0/lfsr_0             1090.4400      4.0    617.4000   466.5600  0.0000  lfsr_NUM_BITS49
+cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49
+cordic_monitor_0                   1123.2000      4.1     15.4800    15.8400  0.0000  signature_analyzer_DATA_WIDTH54
+cordic_monitor_0/misr_0            1091.8800      4.0    579.2400   506.1600  0.0000  misr_NUM_BITS54
+cordic_monitor_0/misr_0/clk_gate_r_misr_data_reg     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_misr_NUM_BITS54
+cordic_top_5                      24514.2002     89.5   2061.3600  6663.5999  0.0000  cordic_top_5_NUM_MICRO_ROTATION12
+cordic_top_5/clk_gate_c_latch_reg[0][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_14
+cordic_top_5/clk_gate_c_latch_reg[10][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_4
+cordic_top_5/clk_gate_c_latch_reg[11][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_3
+cordic_top_5/clk_gate_c_latch_reg[12][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_2
+cordic_top_5/clk_gate_c_latch_reg[13][x]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_1
+cordic_top_5/clk_gate_c_latch_reg[1][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_13
+cordic_top_5/clk_gate_c_latch_reg[2][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_12
+cordic_top_5/clk_gate_c_latch_reg[3][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_11
+cordic_top_5/clk_gate_c_latch_reg[4][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_10
+cordic_top_5/clk_gate_c_latch_reg[5][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_9
+cordic_top_5/clk_gate_c_latch_reg[6][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_8
+cordic_top_5/clk_gate_c_latch_reg[7][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_7
+cordic_top_5/clk_gate_c_latch_reg[8][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_6
+cordic_top_5/clk_gate_c_latch_reg[9][func]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_5
+cordic_top_5/clk_gate_s_latch_reg[0][x]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0
+cordic_top_5/clk_gate_s_latch_reg[1][z]     6.4800     0.0     0.0000    6.4800 0.0000 SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_15
+cordic_top_5/cordic_stage[0].stage  1320.8400     4.8   1320.8400     0.0000  0.0000  cordic_stage_11
+cordic_top_5/cordic_stage[10].stage  1249.2000     4.6  1249.2000     0.0000  0.0000  cordic_stage_1
+cordic_top_5/cordic_stage[11].stage  1256.0400     4.6  1256.0400     0.0000  0.0000  cordic_stage_0
+cordic_top_5/cordic_stage[1].stage  1317.2400     4.8   1317.2400     0.0000  0.0000  cordic_stage_10
+cordic_top_5/cordic_stage[2].stage  1335.9600     4.9   1335.9600     0.0000  0.0000  cordic_stage_9
+cordic_top_5/cordic_stage[3].stage  1334.5200     4.9   1334.5200     0.0000  0.0000  cordic_stage_8
+cordic_top_5/cordic_stage[4].stage  1789.5600     6.5   1789.5600     0.0000  0.0000  cordic_stage_7
+cordic_top_5/cordic_stage[5].stage  1181.1600     4.3   1181.1600     0.0000  0.0000  cordic_stage_6
+cordic_top_5/cordic_stage[6].stage  1202.0400     4.4   1202.0400     0.0000  0.0000  cordic_stage_5
+cordic_top_5/cordic_stage[7].stage  1226.8800     4.5   1226.8800     0.0000  0.0000  cordic_stage_4
+cordic_top_5/cordic_stage[8].stage  1236.9600     4.5   1236.9600     0.0000  0.0000  cordic_stage_3
+cordic_top_5/cordic_stage[9].stage  1235.1600     4.5   1235.1600     0.0000  0.0000  cordic_stage_2
+--------------------------------  ----------  -------  ----------  ---------  ------  ---------------------------------------------------------
+Total                                                  19602.7203  7801.9198  0.0000
+
+1
+
+NAND2 equivalent cell area: 19031.0001285

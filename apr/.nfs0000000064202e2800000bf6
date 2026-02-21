@@ -1,0 +1,43 @@
+#@ # 
+#@ # Running icc2_shell Version W-2024.09 for linux64 -- Aug 25, 2024
+#@ # Date:   Tue Nov  5 18:15:20 2024
+#@ # Run by: jdudik6@ece-linlab16.ece.gatech.edu
+#@ 
+
+source -echo -verbose apr.tcl
+ls
+win_set_filter -visible -class cell -filter {assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -visible -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -visible -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -visible -class placement_blockage -filter {wiring} -layer {0-37}
+win_set_filter -expand_cell_types {soft_macro  }
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage block_shielding topology_node topology_edge topology_repeater annotation_shape core_area die_area edit_group shape via terminal fill_cell metal_area metal_area_hole placement_blockage }
+win_set_filter -class cell -filter {array assembly_die_margin bridge clock_margin filler_allowed_margin hard_macro_margin hard_margin route_blockage_margin seal_ring_margin soft_margin substrate} -layer {}
+win_set_filter -class pseudo_bump -filter {deleted} -layer {}
+win_set_filter -class pseudo_tsv -filter {deleted} -layer {}
+win_set_filter -class placement_blockage -filter {wiring} -layer {0-37}
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region bump_region pseudo_bump pseudo_tsv pin_blockage topology_node topology_edge topology_repeater annotation_shape edit_group shape via metal_area metal_area_hole placement_blockage }
+gui_zoom -window [gui_get_current_window -view] -full
+gui_set_mouse_tool_option -tool SELECT -option {Operation} -value {Replace}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {40.410 145.955}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {40.410 145.960}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {40.410 145.955}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {68.860 128.810}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {50.250 77.630}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {36.025 80.950}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {34.030 80.485}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {33.765 80.420}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {11.165 74.705}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {13.825 76.305}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {40.940 126.550}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {40.940 126.555}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {39.480 96.180}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {42.400 63.550}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {42.400 63.550}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {62.605 66.045}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {62.610 66.065}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {62.610 66.065}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {62.480 66.195}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {62.745 65.930}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 2 -at_point {62.745 65.935}
+gui_zoom -window [gui_get_current_window -types Layout -mru] -factor 0.5 -at_point {62.740 65.935}

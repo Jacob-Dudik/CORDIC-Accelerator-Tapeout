@@ -1,0 +1,57 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+        -verbose
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 17:12:19 2024
+****************************************
+
+
+Library(s) Used:
+
+    tcbn65gplustc (File: /tools/pdk/designkits/tsmc/tsmc65gp/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn65gplus_200a/tcbn65gplustc.db)
+
+
+Operating Conditions: NCCOM   Library: tcbn65gplustc
+Wire Load Model Mode: Inactive.
+
+
+Global Operating Voltage = 1    
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+Warning: Cannot report correlated power unless power prediction mode is set. (PWR-727)
+Power Breakdown
+---------------
+
+                             Cell        Driven Net  Tot Dynamic      Cell
+                             Internal    Switching   Power (mW)       Leakage
+Cell                         Power (mW)  Power (mW)  (% Cell/Tot)     Power (nW)
+--------------------------------------------------------------------------------
+Netlist Power                   2.1658      0.7117   2.878e+00 (75%)  1.339e+05
+Estimated Clock Tree Power   N/A         N/A         N/A (N/A)        N/A
+--------------------------------------------------------------------------------
+                 Internal         Switching           Leakage            Total                         Cell
+Power Group      Power            Power               Power              Power   (   %    )  Attrs  Count
+---------------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+clock_network      1.5438            0.2162          347.8328            1.7603  (  58.45%)            13 i
+register           0.1788        4.5817e-02        4.1624e+04            0.2663  (   8.84%)            1016
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+combinational      0.4432            0.4497        9.1965e+04            0.9849  (  32.70%)            11216
+---------------------------------------------------------------------------------------------------------
+Total              2.1658 mW         0.7117 mW     1.3394e+05 nW         3.0115 mW
+1

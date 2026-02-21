@@ -1,0 +1,137 @@
+Test 0 of simple_rot
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=2.2219, y=-2.6317, z=0.0003
+Logged Output:   x=2.2294, y=-2.6406, z=0.0004
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_cordic_only
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=1.4144, y=-0.0002, z=1.5709
+Logged Output:   x=1.4191, y=-0.0001, z=1.5708
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_rotation_q1
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=-0.0002, y=1.0002, z=-0.0002
+Logged Output:   x=0.0001, y=1.0038, z=0.0001
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_vector_q1
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=1.0002, y=-0.0002, z=1.5710
+Logged Output:   x=1.0038, y=-0.0001, z=1.5709
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of milestone_1a_test1
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=0.2763, y=0.9693, z=0.0004
+Logged Output:   x=0.2771, y=0.9725, z=0.0004
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of milestone_1a_test2
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=0.8645, y=-0.0003, z=0.5208
+Logged Output:   x=0.8674, y=-0.0004, z=0.5209
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_rot_q2
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=-0.9661, y=0.2587, z=-0.0002
+Logged Output:   x=-0.9692, y=0.2598, z=0.0001
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_vec_q2
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=1.0001, y=-0.0002, z=2.0946
+Logged Output:   x=1.0035, y=-0.0002, z=2.0946
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_rot_q3
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=-0.2587, y=-0.9661, z=-0.0002
+Logged Output:   x=-0.2599, y=-0.9692, z=0.0001
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_vec_q3
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=1.0001, y=-0.0002, z=3.6654
+Logged Output:   x=1.0035, y=-0.0002, z=3.6654
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_rot_q4
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=0.9661, y=-0.2587, z=-0.0002
+Logged Output:   x=0.9692, y=-0.2599, z=0.0001
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of simple_vec_q4
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=1.0001, y=-0.0002, z=5.2362
+Logged Output:   x=1.0035, y=-0.0002, z=5.2362
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of negative_rot_1
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=0.0003, y=1.0002, z=0.0004
+Logged Output:   x=0.0001, y=1.0038, z=0.0004
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of data_back_2_back
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=-0.9661, y=0.2587, z=-0.0002
+Logged Output:   x=-0.9692, y=0.2598, z=0.0001
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test 1 of data_back_2_back
+Test 1 Comparison at time 485 with input at time 325:
+Expected Output: x=1.0001, y=-0.0002, z=2.0946
+Logged Output:   x=1.0035, y=-0.0002, z=2.0946
+Test 1 Results: x=PASS, y=PASS, z=PASS
+
+Test 2 of data_back_2_back
+Test 2 Comparison at time 495 with input at time 335:
+Expected Output: x=-0.2587, y=-0.9661, z=-0.0002
+Logged Output:   x=-0.2599, y=-0.9692, z=0.0001
+Test 2 Results: x=PASS, y=PASS, z=PASS
+
+Test 3 of data_back_2_back
+Test 3 Comparison at time 505 with input at time 345:
+Expected Output: x=1.0001, y=-0.0002, z=3.6654
+Logged Output:   x=1.0035, y=-0.0002, z=3.6654
+Test 3 Results: x=PASS, y=PASS, z=PASS
+
+Test 4 of data_back_2_back
+Test 4 Comparison at time 515 with input at time 355:
+Expected Output: x=0.9661, y=-0.2587, z=-0.0002
+Logged Output:   x=0.9692, y=-0.2599, z=0.0001
+Test 4 Results: x=PASS, y=PASS, z=PASS
+
+Test 5 of data_back_2_back
+Test 5 Comparison at time 525 with input at time 365:
+Expected Output: x=1.0001, y=-0.0002, z=5.2362
+Logged Output:   x=1.0035, y=-0.0002, z=5.2362
+Test 5 Results: x=PASS, y=PASS, z=PASS
+
+Test 6 of data_back_2_back
+Test 6 Comparison at time 535 with input at time 375:
+Expected Output: x=0.0003, y=1.0002, z=0.0004
+Logged Output:   x=0.0001, y=1.0038, z=0.0004
+Test 6 Results: x=PASS, y=PASS, z=PASS
+
+Test 0 of rot_over_max
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=-1.0002, y=0.0003, z=0.0004
+Logged Output:   x=-1.0037, y=-0.0004, z=-0.0004
+Test 0 Results: x=PASS, y=FAIL, z=FAIL
+
+Test 0 of rot_under_min
+Test 0 Comparison at time 475 with input at time 315:
+Expected Output: x=-1.0002, y=-0.0003, z=-0.0004
+Logged Output:   x=-1.0037, y=-0.0004, z=-0.0004
+Test 0 Results: x=PASS, y=PASS, z=PASS
+
+Test random PASS
+Test random PASS
+Test data_back_2_back PASS
+Test vec_err_3 PASS
+Test vec_err_3 PASS

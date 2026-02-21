@@ -1,0 +1,4 @@
+./syn_results/cordic_wrapper_5.syn.v
+./tb_cordic_wrapper_syn.sv
+/tools/pdk/tsmc/musesemi/65MSRFGP/tcbn65gplus_200a/TSMCHOME/digital/Front_End/verilog/tcbn65gplus_200a/tcbn65gplus.v
+

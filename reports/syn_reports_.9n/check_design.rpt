@@ -1,0 +1,863 @@
+ 
+****************************************
+check_design summary:
+Version:     W-2024.09
+Date:        Sat Nov  2 15:31:53 2024
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     12
+    Unconnected ports (LINT-28)                                     7
+    Feedthrough (LINT-29)                                           3
+    Shorted outputs (LINT-31)                                       2
+
+Cells                                                             415
+    Cells do not drive (LINT-1)                                     6
+    Connected to power or ground (LINT-32)                        389
+    Nets connected to multiple pins on same cell (LINT-33)         20
+
+Nets                                                                3
+    Unloaded nets (LINT-2)                                          3
+--------------------------------------------------------------------------------
+
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', cell 'C2764' does not drive any nets. (LINT-1)
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', cell 'C2770' does not drive any nets. (LINT-1)
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', cell 'C2774' does not drive any nets. (LINT-1)
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', cell 'C2777' does not drive any nets. (LINT-1)
+Warning: In design 'cordic_stage', cell 'C331' does not drive any nets. (LINT-1)
+Warning: In design 'cordic_stage', cell 'C332' does not drive any nets. (LINT-1)
+Warning: In design 'cordic_wrapper_5', net 'cordic_top_5/c_output[12][y][0]' driven by pin 'cordic_top_5/cordic_stage[11].stage/o_data[y][0]' has no loads. (LINT-2)
+Warning: In design 'cordic_wrapper_5', net 'cordic_top_5/c_output[12][x][0]' driven by pin 'cordic_top_5/cordic_stage[11].stage/o_data[x][0]' has no loads. (LINT-2)
+Warning: In design 'cordic_wrapper_5', net 'cordic_top_5/c_output[12][func]' driven by pin 'cordic_top_5/cordic_stage[11].stage/o_data[func]' has no loads. (LINT-2)
+Warning: In design 'cordic_wrapper_5', port 'i_data[55]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', port 'i_data[53]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', port 'i_data[52]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', port 'i_data[35]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', port 'i_data[34]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', port 'i_data[17]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', port 'i_data[16]' is not connected to any nets. (LINT-28)
+Warning: In design 'cordic_wrapper_5', input port 'i_clk' is connected directly to output port 'o_sample_clk'. (LINT-29)
+Warning: In design 'cordic_stage', input port 'i_data[valid]' is connected directly to output port 'o_data[valid]'. (LINT-29)
+Warning: In design 'cordic_stage', input port 'i_data[func]' is connected directly to output port 'o_data[func]'. (LINT-29)
+Warning: In design 'cordic_wrapper_5', output port 'o_data[55]' is connected directly to output port 'o_data[53]'. (LINT-31)
+Warning: In design 'cordic_wrapper_5', output port 'o_data[55]' is connected directly to output port 'o_data[54]'. (LINT-31)
+Warning: In design 'cordic_wrapper_5', a pin on submodule 'cordic_monitor_0' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_seed_data[53]' is connected to logic 0. 
+Warning: In design 'cordic_wrapper_5', a pin on submodule 'cordic_monitor_0' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_seed_data[52]' is connected to logic 0. 
+Warning: In design 'cordic_wrapper_5', a pin on submodule 'cordic_monitor_0' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_seed_data[51]' is connected to logic 0. 
+Warning: In design 'cordic_wrapper_5', a pin on submodule 'cordic_monitor_0' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_seed_data[50]' is connected to logic 0. 
+Warning: In design 'cordic_wrapper_5', a pin on submodule 'cordic_monitor_0' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_seed_data[49]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[0].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[1].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[2].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[3].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[4].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[5].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[6].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[7].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[8].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[9].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[10].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[31]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[30]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[29]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[28]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[27]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[26]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[25]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[24]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[23]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[22]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[21]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[20]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[19]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[18]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[17]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[16]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[15]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[14]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[13]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[12]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[11]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[10]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[9]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[8]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[7]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[6]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[5]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[4]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[3]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[2]' is connected to logic 0. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[1]' is connected to logic 1. 
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', a pin on submodule 'cordic_stage[11].stage' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'urot_index[0]' is connected to logic 1. 
+Warning: In design 'cordic_wrapper_5', the same net is connected to more than one pin on submodule 'cordic_monitor_0'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'i_seed_data[53]', 'i_seed_data[52]'', 'i_seed_data[51]', 'i_seed_data[50]', 'i_seed_data[49]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[0].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[2]', 'urot_index[1]', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[1].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[2]', 'urot_index[1]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[2].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[2]', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[3].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[2]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[3].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[1]', 'urot_index[0]''.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[4].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[1]', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[5].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[1]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[5].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[2]', 'urot_index[0]''.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[6].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[6].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[2]', 'urot_index[1]''.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[7].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[3]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[7].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[2]', 'urot_index[1]'', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[8].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[2]', 'urot_index[1]', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[9].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[2]', 'urot_index[1]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[9].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[3]', 'urot_index[0]''.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[10].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[2]', 'urot_index[0]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[10].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[3]', 'urot_index[1]''.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[11].stage'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'urot_index[31]', 'urot_index[30]'', 'urot_index[29]', 'urot_index[28]', 'urot_index[27]', 'urot_index[26]', 'urot_index[25]', 'urot_index[24]', 'urot_index[23]', 'urot_index[22]', 'urot_index[21]', 'urot_index[20]', 'urot_index[19]', 'urot_index[18]', 'urot_index[17]', 'urot_index[16]', 'urot_index[15]', 'urot_index[14]', 'urot_index[13]', 'urot_index[12]', 'urot_index[11]', 'urot_index[10]', 'urot_index[9]', 'urot_index[8]', 'urot_index[7]', 'urot_index[6]', 'urot_index[5]', 'urot_index[4]', 'urot_index[2]'.
+Warning: In design 'cordic_top_5_NUM_MICRO_ROTATION12', the same net is connected to more than one pin on submodule 'cordic_stage[11].stage'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'urot_index[3]', 'urot_index[1]'', 'urot_index[0]'.
+1

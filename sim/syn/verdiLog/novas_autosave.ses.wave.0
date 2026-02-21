@@ -1,0 +1,286 @@
+Magic 271485
+Revision Verdi_W-2024.09
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 25 1920 918 218 250
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/nethome/jdudik6/CORDIC_project/sim/syn/cordic.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 0.000000 183570.000000
+cursor 37605.000000
+marker 47500.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 0
+; marker line index
+markerPos 71
+
+; Run Time Signal and Member
+; userBusMem member ...
+; saveRunSig name
+activeDirFile "" "/nethome/jdudik6/CORDIC_project/sim/syn/cordic.fsdb"
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__0_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__1_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__2_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__3_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__4_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__5_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__6_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__7_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__8_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__9_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__10_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__11_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__12_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__13_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__14_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__15_
+saveRunSig "/NewBus[15:0]"
+
+; Run Time Signal and Member
+; userBusMem member ...
+; saveRunSig name
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__15_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__14_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__13_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__12_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__11_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__10_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__9_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__8_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__7_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__6_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__5_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__4_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__3_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__15_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__14_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__13_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__12_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__11_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__10_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__9_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__8_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__7_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__6_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__5_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__4_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__3_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__2_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__1_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__y__0_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__15_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__14_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__13_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__12_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__11_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__10_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__9_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__8_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__7_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__6_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__5_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__4_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__3_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__2_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__1_
+userBusMem /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__0_
+saveRunSig "/Latch 0[0:44]"
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/nethome/jdudik6/CORDIC_project/sim/syn/cordic.fsdb"
+addSignal -h 15 -UNSIGNED -BIN /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_0__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G2"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_1__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G3"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_2__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G4"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_3__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G5"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_4__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G6"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_5__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G7"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_6__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G8"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_7__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G9"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_8__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G10"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_9__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G11"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_10__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G12"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_11__stage/i_data[55:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope o_data[55:0]
+addGroup "G13"
+addSignal -h 15 /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__x__0_
+addSignal -h 15 -holdScope c_latch_0__x__1_
+addSignal -h 15 -holdScope c_latch_0__x__2_
+addSignal -h 15 -holdScope c_latch_0__x__3_
+addSignal -h 15 -holdScope c_latch_0__x__4_
+addSignal -h 15 -holdScope c_latch_0__x__5_
+addSignal -h 15 -holdScope c_latch_0__x__6_
+addSignal -h 15 -holdScope c_latch_0__x__7_
+addSignal -h 15 -holdScope c_latch_0__x__8_
+addSignal -h 15 -holdScope c_latch_0__x__9_
+addSignal -h 15 -holdScope c_latch_0__x__10_
+addSignal -h 15 -holdScope c_latch_0__x__11_
+addSignal -h 15 -holdScope c_latch_0__x__12_
+addSignal -h 15 -holdScope c_latch_0__x__13_
+addSignal -h 15 -holdScope c_latch_0__x__14_
+addSignal -h 15 -holdScope c_latch_0__x__15_
+addSignal -h 15 -holdScope c_latch_0__y__0_
+addSignal -h 15 -holdScope c_latch_0__y__1_
+addSignal -h 15 -holdScope c_latch_0__y__2_
+addSignal -h 15 -holdScope c_latch_0__y__3_
+addSignal -h 15 -holdScope c_latch_0__y__4_
+addSignal -h 15 -holdScope c_latch_0__y__5_
+addSignal -h 15 -holdScope c_latch_0__y__6_
+addSignal -h 15 -holdScope c_latch_0__y__7_
+addSignal -h 15 -holdScope c_latch_0__y__8_
+addSignal -h 15 -holdScope c_latch_0__y__9_
+addSignal -h 15 -holdScope c_latch_0__y__10_
+addSignal -h 15 -holdScope c_latch_0__y__11_
+addSignal -h 15 -holdScope c_latch_0__y__12_
+addSignal -h 15 -holdScope c_latch_0__y__13_
+addSignal -h 15 -holdScope c_latch_0__y__14_
+addSignal -h 15 -holdScope c_latch_0__y__15_
+addSignal -h 15 /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__0_/Q
+addSignal -h 15 /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__1_/Q
+addSignal -h 15 /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__2_/Q
+addSignal -h 15 /tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_0__z__3_
+addSignal -h 15 -holdScope c_latch_0__z__4_
+addSignal -h 15 -holdScope c_latch_0__z__5_
+addSignal -h 15 -holdScope c_latch_0__z__6_
+addSignal -h 15 -holdScope c_latch_0__z__7_
+addSignal -h 15 -holdScope c_latch_0__z__8_
+addSignal -h 15 -holdScope c_latch_0__z__9_
+addSignal -h 15 -holdScope c_latch_0__z__10_
+addSignal -h 15 -holdScope c_latch_0__z__11_
+addSignal -h 15 -holdScope c_latch_0__z__12_
+addSignal -h 15 -holdScope c_latch_0__z__13_
+addSignal -h 15 -holdScope c_latch_0__z__14_
+addSignal -h 15 -holdScope c_latch_0__z__15_
+addGroup "G14"
+addSignal -h 15 -UNSIGNED -HEX /tb_cordic_wrapper/cordic_wrapper_5/cordic_in[48:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope cordic_out[54:0]
+addSignal -h 15 -holdScope g_clk
+addSignal -h 15 -holdScope i_clk
+addSignal -h 15 -UNSIGNED -HEX /NewBus[15:0]
+addSignal -h 15 -UNSIGNED -HEX /Latch 0[0:44]
+addGroup "c_latch_reg_0__z__0_"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/nethome/jdudik6/CORDIC_project/sim/syn/cordic.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/AN2D1"
+"/tb_cordic_wrapper"
+"/tb_cordic_wrapper/cordic_wrapper_5"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__0_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__1_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__9_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_12__y__6_"
+
+SCOPE_LIST_BEGIN
+"/AN2D1"
+"/tb_cordic_wrapper"
+"/tb_cordic_wrapper/TEST_CASE"
+"/tb_cordic_wrapper/cordic_wrapper_5"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_monitor_0"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/clk_gate_c_latch_reg_0__func_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/clk_gate_c_latch_reg_2__func_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_0__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_1__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_2__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_3__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_4__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_5__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_6__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_7__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_8__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_9__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_10__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/cordic_stage_11__stage"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_12__y__6_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_12__z__0_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_12__z__3_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_12__z__2_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/U4"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__6_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__7_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__5_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__8_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__4_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__0_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__2_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/clk_gate_c_latch_reg_0__func_/latch"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_13__x__9_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_13__x__7_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_1__x__0_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__13_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_1__x__6_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_1__x__10_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__y__7_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__z__1_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_3__z__9_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_1__z__1_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_1__z__0_"
+"/tb_cordic_wrapper/cordic_wrapper_5/async_rst_0"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_driver_0"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__func_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__valid_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__x__0_"
+"/tb_cordic_wrapper/cordic_wrapper_5/cordic_top_5/c_latch_reg_0__x__12_"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+

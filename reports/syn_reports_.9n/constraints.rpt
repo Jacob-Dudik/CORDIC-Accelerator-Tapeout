@@ -1,0 +1,548 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : constraint
+        -all_violators
+        -verbose
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 15:35:55 2024
+****************************************
+
+
+    Net: cordic_top_5/c_latch[3][x][12]
+
+    max_transition         0.08
+  - Transition Time        0.11
+  ------------------------------
+    Slack                 -0.03  (VIOLATED)
+
+    List of pins on net "cordic_top_5/c_latch[3][x][12]" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/c_latch_reg[3][x][12]/Q
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[2].stage/U168/A2
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[2].stage/U92/I
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[2].stage/U166/A2
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[2].stage/U172/A1
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[2].stage/U310/A2
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[2].stage/U311/A2
+                                0.08           0.11          -0.03  (VIOLATED)
+
+    Net: cordic_top_5/s_output[0][x_out][17]
+
+    max_transition         0.08
+  - Transition Time        0.11
+  ------------------------------
+    Slack                 -0.03  (VIOLATED)
+
+    List of pins on net "cordic_top_5/s_output[0][x_out][17]" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/U148/A1
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/U473/A1
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/U476/A1
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/U477/A1
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/s_latch_reg[0][x][17]/D
+                                0.08           0.11          -0.03  (VIOLATED)
+       PIN :   cordic_top_5/c_latch_reg[13][x][17]/Q
+                                0.08           0.11          -0.03  (VIOLATED)
+
+    Net: cordic_top_5/c_latch[8][x][17]
+
+    max_transition         0.08
+  - Transition Time        0.10
+  ------------------------------
+    Slack                 -0.02  (VIOLATED)
+
+    List of pins on net "cordic_top_5/c_latch[8][x][17]" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/c_latch_reg[8][x][17]/Q
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[7].stage/U133/I
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[7].stage/U137/A1
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[7].stage/U153/A1
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[7].stage/U184/A1
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[7].stage/U259/A1
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[7].stage/U260/A1
+                                0.08           0.10          -0.02  (VIOLATED)
+
+    Net: cordic_top_5/n1131
+
+    max_transition         0.08
+  - Transition Time        0.10
+  ------------------------------
+    Slack                 -0.02  (VIOLATED)
+
+    List of pins on net "cordic_top_5/n1131" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/c_latch_reg[8][z][6]/CN
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/c_latch_reg[8][z][5]/CN
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/c_latch_reg[8][z][1]/CN
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/c_latch_reg[7][z][2]/CN
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/c_latch_reg[7][z][4]/CN
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U238/Z
+                                0.08           0.10          -0.02  (VIOLATED)
+
+    Net: cordic_top_5/cordic_stage[6].stage/n680
+
+    max_transition         0.08
+  - Transition Time        0.10
+  ------------------------------
+    Slack                 -0.02  (VIOLATED)
+
+    List of pins on net "cordic_top_5/cordic_stage[6].stage/n680" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/cordic_stage[6].stage/U127/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[6].stage/U536/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[6].stage/U518/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[6].stage/U527/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[6].stage/U559/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/cordic_stage[6].stage/U426/Z
+                                0.08           0.10          -0.02  (VIOLATED)
+
+    Net: cordic_top_5/c_output[0][x][15]
+
+    max_transition         0.08
+  - Transition Time        0.10
+  ------------------------------
+    Slack                 -0.02  (VIOLATED)
+
+    List of pins on net "cordic_top_5/c_output[0][x][15]" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/c_latch_reg[1][x][15]/D
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U567/ZN
+                                0.08           0.10          -0.02  (VIOLATED)
+
+    Net: cordic_driver_0/lfsr_0/n31
+
+    max_transition         0.08
+  - Transition Time        0.09
+  ------------------------------
+    Slack                 -0.01  (VIOLATED)
+
+    List of pins on net "cordic_driver_0/lfsr_0/n31" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_driver_0/lfsr_0/U72/A2
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_driver_0/lfsr_0/U63/ZN
+                                0.08           0.09          -0.01  (VIOLATED)
+
+    Net: cordic_driver_0/lfsr_0/n16
+
+    max_transition         0.08
+  - Transition Time        0.09
+  ------------------------------
+    Slack                 -0.01  (VIOLATED)
+
+    List of pins on net "cordic_driver_0/lfsr_0/n16" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_driver_0/lfsr_0/U38/A1
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_driver_0/lfsr_0/U27/ZN
+                                0.08           0.09          -0.01  (VIOLATED)
+
+    Net: cordic_top_5/n1055
+
+    max_transition         0.08
+  - Transition Time        0.09
+  ------------------------------
+    Slack                 -0.01  (VIOLATED)
+
+    List of pins on net "cordic_top_5/n1055" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/c_latch_reg[5][z][8]/CN
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U280/I
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U173/I
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U530/I
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U265/I
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U304/I
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U102/ZN
+                                0.08           0.09          -0.01  (VIOLATED)
+
+    Net: cordic_driver_0/lfsr_0/n32
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/c_latch[4][x][12]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[0].stage/n609
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n228
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/c_output[0][y][6]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[0].stage/n610
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/c_latch[2][x][10]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_driver_0/lfsr_0/n5
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/n1129
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/c_output[12][y][16]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/n1061
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n348
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/n697
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/c_output[0][z][11]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n835
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: o_data[0]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_driver_0/lfsr_0/N27
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[5].stage/n663
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[0].stage/n693
+
+    max_fanout             6.00
+  - Fanout                21.00
+  ------------------------------
+    Slack                -15.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[3].stage/n696
+
+    max_fanout             6.00
+  - Fanout                18.00
+  ------------------------------
+    Slack                -12.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[11].stage/n718
+
+    max_fanout             6.00
+  - Fanout                18.00
+  ------------------------------
+    Slack                -12.00  (VIOLATED)
+
+
+    Net: cordic_monitor_0/misr_0/n265
+
+    max_fanout             6.00
+  - Fanout                15.00
+  ------------------------------
+    Slack                 -9.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[7].stage/n171
+
+    max_fanout             6.00
+  - Fanout                15.00
+  ------------------------------
+    Slack                 -9.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[8].stage/n715
+
+    max_fanout             6.00
+  - Fanout                13.00
+  ------------------------------
+    Slack                 -7.00  (VIOLATED)
+
+
+    Net: cordic_driver_0/lfsr_0/n370
+
+    max_fanout             6.00
+  - Fanout                12.00
+  ------------------------------
+    Slack                 -6.00  (VIOLATED)
+
+
+    Net: cordic_monitor_0/misr_0/n227
+
+    max_fanout             6.00
+  - Fanout                12.00
+  ------------------------------
+    Slack                 -6.00  (VIOLATED)
+
+
+    Net: n75
+
+    max_fanout             6.00
+  - Fanout                12.00
+  ------------------------------
+    Slack                 -6.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[1].stage/n732
+
+    max_fanout             6.00
+  - Fanout                11.00
+  ------------------------------
+    Slack                 -5.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[5].stage/n648
+
+    max_fanout             6.00
+  - Fanout                11.00
+  ------------------------------
+    Slack                 -5.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[10].stage/n726
+
+    max_fanout             6.00
+  - Fanout                11.00
+  ------------------------------
+    Slack                 -5.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[1].stage/n717
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[6].stage/n669
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[2].stage/n758
+
+    max_fanout             6.00
+  - Fanout                 9.00
+  ------------------------------
+    Slack                 -3.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[9].stage/n56
+
+    max_fanout             6.00
+  - Fanout                 8.00
+  ------------------------------
+    Slack                 -2.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[10].stage/n690
+
+    max_fanout             6.00
+  - Fanout                 8.00
+  ------------------------------
+    Slack                 -2.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[2].stage/n759
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[8].stage/n705
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/n1061
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/n1278
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Design: cordic_wrapper_5
+
+    max_leakage_power          0.00
+  - Current Leakage Power  122120.10
+  ----------------------------------
+    Slack                  -122120.10  (VIOLATED)
+
+
+    Net: o_sample_clk
+
+    multiport_net          0.00
+  - actual cost            1.00
+  ------------------------------
+    Violation             -1.00  (VIOLATED)
+
+
+1

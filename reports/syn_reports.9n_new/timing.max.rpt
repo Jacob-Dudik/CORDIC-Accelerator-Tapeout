@@ -1,0 +1,421 @@
+ 
+****************************************
+Report : timing
+        -path end
+        -delay max
+        -nworst 2
+        -max_paths 200
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 17:12:17 2024
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: NCCOM   Library: tcbn65gplustc
+Wire Load Model Mode: Inactive.
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+cordic_top_5/c_latch_reg[3][y][17]/D (DFQD1)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[1][y][15]/D (DFQD4)
+                                    0.68 r *          0.68         0.00
+cordic_top_5/c_latch_reg[3][y][17]/D (DFQD1)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[13][x][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][x][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][y][17]/D (DFQD2)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[10][y][17]/D (DFQD2)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[3][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][y][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][x][17]/D (DFQD1)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[7][x][17]/D (DFQD1)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[5][y][17]/D (DFQD2)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[9][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][y][17]/D (DFQD2)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[2][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][z][8]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][z][8]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][z][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][z][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[6][y][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][z][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][z][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[6][z][7]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[6][z][7]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[33]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[9][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[35]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[4][z][7]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][z][7]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[6][y][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][8]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][y][17]/D (DFQD1)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[6][y][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[6][y][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][x][15]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][z][9]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][z][9]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[39]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[1][y][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][8]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][z][16]/D (DFQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[11][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[11][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][z][12]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][z][12]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][y][16]/D (DFQD1)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[13][y][16]/D (DFQD1)
+                                    0.71 f *          0.71         0.00
+cordic_top_5/c_latch_reg[10][z][17]/D (DFQD2)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[10][z][17]/D (DFQD2)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[3][x][17]/D (DFQD2)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[3][x][17]/D (DFQD2)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[8][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[15]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[15]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[13][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][x][15]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][6]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][z][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][12]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][z][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][12]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][z][13]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][z][13]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][y][6]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][z][17]/D (DFQD1)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[13][z][17]/D (DFQD1)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[2][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[23]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[23]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[29]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[29]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[5][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[33]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[17]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[17]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[7][z][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][z][17]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[43]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[43]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[35]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[42]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[42]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[2][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[21]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_driver_0/lfsr_0/r_lfsr_data_reg[21]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[2][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][x][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][x][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][z][17]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[39]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[11][x][17]/D (DFQD1)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[11][x][17]/D (DFQD1)
+                                    0.69 r *          0.70         0.00
+cordic_top_5/c_latch_reg[11][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[11][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][x][8]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][x][8]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][x][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[11][y][16]/D (DFQD1)
+                                    0.70 f *          0.71         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[38]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[11][y][16]/D (DFQD1)
+                                    0.70 f *          0.71         0.00
+cordic_top_5/c_latch_reg[13][x][8]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][x][8]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[22]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[3][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[31]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[2][z][16]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][z][16]/D (DFQD4)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][z][16]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][z][16]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[40]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[11][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[11][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][z][12]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[2][z][12]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][y][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][x][10]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][y][17]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[21]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[13][x][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][x][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][y][17]/D (DFQD2)
+                                    0.70 f *          0.71         0.00
+cordic_top_5/c_latch_reg[5][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][16]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][y][17]/D (DFQD2)
+                                    0.70 f *          0.71         0.00
+cordic_top_5/c_latch_reg[7][x][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][x][14]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[11][x][15]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[11][x][15]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[34]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[19]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[9][z][16]/D (DFQD4)
+                                    0.68 r *          0.69         0.00
+cordic_top_5/c_latch_reg[9][z][16]/D (DFQD4)
+                                    0.68 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][z][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[4][z][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[1][z][16]/D (DFQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[5][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[5][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[14]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[32]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[38]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[3][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[3][x][14]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[22]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_monitor_0/misr_0/r_misr_data_reg[31]/D (DFCSNQD1)
+                                    0.70 f *          0.70         0.00
+cordic_top_5/c_latch_reg[12][y][3]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][y][3]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][y][1]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][y][1]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[8][x][10]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][z][16]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[10][z][16]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][z][16]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][z][16]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[12][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][x][6]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[7][x][6]/D (DFQD2)
+                                    0.69 r *          0.69         0.00
+cordic_top_5/c_latch_reg[13][x][6]/D (DFQD1)
+                                    0.69 r *          0.69         0.00
+
+1

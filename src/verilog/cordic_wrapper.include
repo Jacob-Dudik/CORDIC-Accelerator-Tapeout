@@ -1,0 +1,13 @@
+./cordic_wrapper_pkg.sv
+./pseudo_rand_num_gen_pkg.sv
+./cordic_top_pkg.sv
+./async_reset.sv
+./lfsr.sv
+./misr.sv
+./pseudo_rand_num_gen.sv
+./signature_analyzer.sv
+./cordic_stage.sv
+./cordic_top.sv
+./cordic_wrapper.sv
+./tb_cordic_wrapper.sv
+

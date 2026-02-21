@@ -1,0 +1,636 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -nworst 2
+        -max_paths 5
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 15:35:56 2024
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: NCCOM   Library: tcbn65gplustc
+Wire Load Model Mode: Inactive.
+
+  Startpoint: i_bypass[0]
+              (input port clocked by clk)
+  Endpoint: o_data[52] (output port clocked by clk)
+  Path Group: FEEDTHROUGH
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_bypass[0] (in)                         0.01       0.11 f
+  U173/Z (BUFFD2)                          0.05 *     0.16 f
+  U372/Z (CKMUX2D1)                        0.07 *     0.23 f
+  o_data[52] (out)                         0.00 *     0.23 f
+  data arrival time                                   0.23
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  output external delay                   -0.10      -0.09
+  data required time                                 -0.09
+  -----------------------------------------------------------
+  data required time                                 -0.09
+  data arrival time                                  -0.23
+  -----------------------------------------------------------
+  slack (MET)                                         0.32
+
+
+  Startpoint: i_bypass[0]
+              (input port clocked by clk)
+  Endpoint: o_data[41] (output port clocked by clk)
+  Path Group: FEEDTHROUGH
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_bypass[0] (in)                         0.01       0.11 f
+  U173/Z (BUFFD2)                          0.05 *     0.16 f
+  U348/Z (CKMUX2D1)                        0.07 *     0.23 f
+  o_data[41] (out)                         0.00 *     0.23 f
+  data arrival time                                   0.23
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  output external delay                   -0.10      -0.09
+  data required time                                 -0.09
+  -----------------------------------------------------------
+  data required time                                 -0.09
+  data arrival time                                  -0.23
+  -----------------------------------------------------------
+  slack (MET)                                         0.32
+
+
+  Startpoint: i_bypass[0]
+              (input port clocked by clk)
+  Endpoint: o_data[4] (output port clocked by clk)
+  Path Group: FEEDTHROUGH
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_bypass[0] (in)                         0.01       0.11 f
+  U173/Z (BUFFD2)                          0.05 *     0.16 f
+  U302/Z (CKMUX2D1)                        0.07 *     0.23 f
+  o_data[4] (out)                          0.00 *     0.23 f
+  data arrival time                                   0.23
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  output external delay                   -0.10      -0.09
+  data required time                                 -0.09
+  -----------------------------------------------------------
+  data required time                                 -0.09
+  data arrival time                                  -0.23
+  -----------------------------------------------------------
+  slack (MET)                                         0.32
+
+
+  Startpoint: i_bypass[0]
+              (input port clocked by clk)
+  Endpoint: o_data[51] (output port clocked by clk)
+  Path Group: FEEDTHROUGH
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_bypass[0] (in)                         0.01       0.11 f
+  U173/Z (BUFFD2)                          0.05 *     0.16 f
+  U370/Z (CKMUX2D1)                        0.07 *     0.23 f
+  o_data[51] (out)                         0.00 *     0.23 f
+  data arrival time                                   0.23
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  output external delay                   -0.10      -0.09
+  data required time                                 -0.09
+  -----------------------------------------------------------
+  data required time                                 -0.09
+  data arrival time                                  -0.23
+  -----------------------------------------------------------
+  slack (MET)                                         0.32
+
+
+  Startpoint: i_bypass[0]
+              (input port clocked by clk)
+  Endpoint: o_data[14] (output port clocked by clk)
+  Path Group: FEEDTHROUGH
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_bypass[0] (in)                         0.01       0.11 f
+  U173/Z (BUFFD2)                          0.05 *     0.16 f
+  U304/Z (CKMUX2D1)                        0.07 *     0.23 f
+  o_data[14] (out)                         0.00 *     0.23 f
+  data arrival time                                   0.23
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  output external delay                   -0.10      -0.09
+  data required time                                 -0.09
+  -----------------------------------------------------------
+  data required time                                 -0.09
+  data arrival time                                  -0.23
+  -----------------------------------------------------------
+  slack (MET)                                         0.32
+
+
+  Startpoint: i_async_rst
+              (input port clocked by clk)
+  Endpoint: async_rst_0/rff1_reg
+            (rising-edge removal check against clock clk)
+  Path Group: REGIN
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_async_rst (in)                         0.00       0.10 f
+  async_rst_0/asyncrst (async_reset)       0.00       0.10 f
+  async_rst_0/U3/ZN (INVD0)                0.02       0.12 r
+  async_rst_0/rff1_reg/SDN (DFSNQD1)       0.00 *     0.12 r
+  data arrival time                                   0.12
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  async_rst_0/rff1_reg/CP (DFSNQD1)        0.00       0.01 r
+  library removal time                     0.06       0.07
+  data required time                                  0.07
+  -----------------------------------------------------------
+  data required time                                  0.07
+  data arrival time                                  -0.12
+  -----------------------------------------------------------
+  slack (MET)                                         0.04
+
+
+  Startpoint: i_async_rst
+              (input port clocked by clk)
+  Endpoint: async_rst_0/rst_reg
+            (rising-edge removal check against clock clk)
+  Path Group: REGIN
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.10       0.10 f
+  i_async_rst (in)                         0.00       0.10 f
+  async_rst_0/asyncrst (async_reset)       0.00       0.10 f
+  async_rst_0/U4/ZN (INVD0)                0.02       0.12 r
+  async_rst_0/rst_reg/SDN (DFSNQD2)        0.00 *     0.12 r
+  data arrival time                                   0.12
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  async_rst_0/rst_reg/CP (DFSNQD2)         0.00       0.01 r
+  library removal time                     0.06       0.07
+  data required time                                  0.07
+  -----------------------------------------------------------
+  data required time                                  0.07
+  data arrival time                                  -0.12
+  -----------------------------------------------------------
+  slack (MET)                                         0.05
+
+
+  Startpoint: i_data[47] (input port clocked by clk)
+  Endpoint: cordic_monitor_0/misr_0/r_misr_data_reg[44]
+            (rising-edge removal check against clock clk)
+  Path Group: REGIN
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 r
+  i_data[47] (in)                                         0.02       0.12 r
+  cordic_monitor_0/i_seed_data[43] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.12 r
+  cordic_monitor_0/misr_0/i_seed_data[43] (misr_NUM_BITS54)
+                                                          0.00       0.12 r
+  cordic_monitor_0/misr_0/U249/ZN (IND2D0)                0.04 *     0.16 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[44]/CDN (DFCSNQD1)
+                                                          0.00 *     0.16 r
+  data arrival time                                                  0.16
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_monitor_0/misr_0/r_misr_data_reg[44]/CP (DFCSNQD1)
+                                                          0.00       0.01 r
+  library removal time                                    0.11       0.12
+  data required time                                                 0.12
+  --------------------------------------------------------------------------
+  data required time                                                 0.12
+  data arrival time                                                 -0.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: i_data[48] (input port clocked by clk)
+  Endpoint: cordic_monitor_0/misr_0/r_misr_data_reg[45]
+            (rising-edge removal check against clock clk)
+  Path Group: REGIN
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 r
+  i_data[48] (in)                                         0.02       0.12 r
+  cordic_monitor_0/i_seed_data[44] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.12 r
+  cordic_monitor_0/misr_0/i_seed_data[44] (misr_NUM_BITS54)
+                                                          0.00       0.12 r
+  cordic_monitor_0/misr_0/U253/ZN (IND2D0)                0.04 *     0.16 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[45]/CDN (DFCSNQD1)
+                                                          0.00 *     0.16 r
+  data arrival time                                                  0.16
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_monitor_0/misr_0/r_misr_data_reg[45]/CP (DFCSNQD1)
+                                                          0.00       0.01 r
+  library removal time                                    0.11       0.12
+  data required time                                                 0.12
+  --------------------------------------------------------------------------
+  data required time                                                 0.12
+  data arrival time                                                 -0.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: i_data[10] (input port clocked by clk)
+  Endpoint: cordic_monitor_0/misr_0/r_misr_data_reg[11]
+            (rising-edge removal check against clock clk)
+  Path Group: REGIN
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 r
+  i_data[10] (in)                                         0.02       0.12 r
+  cordic_monitor_0/i_seed_data[10] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.12 r
+  cordic_monitor_0/misr_0/i_seed_data[10] (misr_NUM_BITS54)
+                                                          0.00       0.12 r
+  cordic_monitor_0/misr_0/U226/ZN (IND2D0)                0.04 *     0.17 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[11]/CDN (DFCSNQD1)
+                                                          0.00 *     0.17 r
+  data arrival time                                                  0.17
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_monitor_0/misr_0/r_misr_data_reg[11]/CP (DFCSNQD1)
+                                                          0.00       0.01 r
+  library removal time                                    0.11       0.12
+  data required time                                                 0.12
+  --------------------------------------------------------------------------
+  data required time                                                 0.12
+  data arrival time                                                 -0.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: i_clk (clock source 'clk')
+  Endpoint: o_sample_clk
+            (output port clocked by clk)
+  Path Group: REGOUT
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  i_clk (in)                               0.00       0.00 r
+  o_sample_clk (out)                       0.00       0.00 r
+  data arrival time                                   0.00
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  output external delay                   -0.10      -0.09
+  data required time                                 -0.09
+  -----------------------------------------------------------
+  data required time                                 -0.09
+  data arrival time                                   0.00
+  -----------------------------------------------------------
+  slack (MET)                                         0.09
+
+
+  Startpoint: cordic_monitor_0/misr_0/r_misr_data_reg[27]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: o_data[26] (output port clocked by clk)
+  Path Group: REGOUT
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_monitor_0/misr_0/r_misr_data_reg[27]/CP (DFCSNQD1)
+                                                          0.00       0.00 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[27]/Q (DFCSNQD1)
+                                                          0.10       0.10 r
+  cordic_monitor_0/misr_0/o_misr_data[26] (misr_NUM_BITS54)
+                                                          0.00       0.10 r
+  cordic_monitor_0/o_data[26] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.10 r
+  U360/Z (CKMUX2D1)                                       0.07 *     0.17 r
+  o_data[26] (out)                                        0.00 *     0.17 r
+  data arrival time                                                  0.17
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  output external delay                                  -0.10      -0.09
+  data required time                                                -0.09
+  --------------------------------------------------------------------------
+  data required time                                                -0.09
+  data arrival time                                                 -0.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.26
+
+
+  Startpoint: cordic_monitor_0/misr_0/r_misr_data_reg[27]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: o_data[26] (output port clocked by clk)
+  Path Group: REGOUT
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_monitor_0/misr_0/r_misr_data_reg[27]/CP (DFCSNQD1)
+                                                          0.00       0.00 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[27]/Q (DFCSNQD1)
+                                                          0.10       0.10 r
+  cordic_monitor_0/misr_0/o_misr_data[26] (misr_NUM_BITS54)
+                                                          0.00       0.10 r
+  cordic_monitor_0/o_data[26] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.10 r
+  U360/Z (CKMUX2D1)                                       0.07 *     0.17 r
+  o_data[26] (out)                                        0.00 *     0.17 r
+  data arrival time                                                  0.17
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  output external delay                                  -0.10      -0.09
+  data required time                                                -0.09
+  --------------------------------------------------------------------------
+  data required time                                                -0.09
+  data arrival time                                                 -0.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.26
+
+
+  Startpoint: cordic_monitor_0/misr_0/r_misr_data_reg[28]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: o_data[27] (output port clocked by clk)
+  Path Group: REGOUT
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_monitor_0/misr_0/r_misr_data_reg[28]/CP (DFCSNQD1)
+                                                          0.00       0.00 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[28]/Q (DFCSNQD1)
+                                                          0.10       0.10 r
+  cordic_monitor_0/misr_0/o_misr_data[27] (misr_NUM_BITS54)
+                                                          0.00       0.10 r
+  cordic_monitor_0/o_data[27] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.10 r
+  U323/Z (CKMUX2D1)                                       0.07 *     0.17 r
+  o_data[27] (out)                                        0.00 *     0.17 r
+  data arrival time                                                  0.17
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  output external delay                                  -0.10      -0.09
+  data required time                                                -0.09
+  --------------------------------------------------------------------------
+  data required time                                                -0.09
+  data arrival time                                                 -0.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.26
+
+
+  Startpoint: cordic_monitor_0/misr_0/r_misr_data_reg[28]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: o_data[27] (output port clocked by clk)
+  Path Group: REGOUT
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_monitor_0/misr_0/r_misr_data_reg[28]/CP (DFCSNQD1)
+                                                          0.00       0.00 r
+  cordic_monitor_0/misr_0/r_misr_data_reg[28]/Q (DFCSNQD1)
+                                                          0.10       0.10 r
+  cordic_monitor_0/misr_0/o_misr_data[27] (misr_NUM_BITS54)
+                                                          0.00       0.10 r
+  cordic_monitor_0/o_data[27] (signature_analyzer_DATA_WIDTH54)
+                                                          0.00       0.10 r
+  U323/Z (CKMUX2D1)                                       0.07 *     0.17 r
+  o_data[27] (out)                                        0.00 *     0.17 r
+  data arrival time                                                  0.17
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  output external delay                                  -0.10      -0.09
+  data required time                                                -0.09
+  --------------------------------------------------------------------------
+  data required time                                                -0.09
+  data arrival time                                                 -0.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.26
+
+
+  Startpoint: async_rst_0/rff1_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: async_rst_0/rst_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  async_rst_0/rff1_reg/CP (DFSNQD1)        0.00       0.00 r
+  async_rst_0/rff1_reg/Q (DFSNQD1)         0.10       0.10 f
+  async_rst_0/rst_reg/D (DFSNQD2)          0.00 *     0.10 f
+  data arrival time                                   0.10
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.01       0.01
+  async_rst_0/rst_reg/CP (DFSNQD2)         0.00       0.01 r
+  library hold time                        0.03       0.04
+  data required time                                  0.04
+  -----------------------------------------------------------
+  data required time                                  0.04
+  data arrival time                                  -0.10
+  -----------------------------------------------------------
+  slack (MET)                                         0.06
+
+
+  Startpoint: cordic_top_5/c_latch_reg[13][z][3]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cordic_top_5/s_latch_reg[0][z][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_top_5/c_latch_reg[13][z][3]/CP (DFKCNQD1)        0.00       0.00 r
+  cordic_top_5/c_latch_reg[13][z][3]/Q (DFKCNQD1)         0.10       0.10 f
+  cordic_top_5/s_latch_reg[0][z][3]/D (DFKCNQD1)          0.00 *     0.10 f
+  data arrival time                                                  0.10
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_top_5/s_latch_reg[0][z][3]/CP (DFKCNQD1)         0.00       0.01 r
+  library hold time                                       0.02       0.03
+  data required time                                                 0.03
+  --------------------------------------------------------------------------
+  data required time                                                 0.03
+  data arrival time                                                 -0.10
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+  Startpoint: cordic_top_5/c_latch_reg[13][z][10]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cordic_top_5/s_latch_reg[0][z][10]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_top_5/c_latch_reg[13][z][10]/CP (DFKCNQD1)       0.00       0.00 r
+  cordic_top_5/c_latch_reg[13][z][10]/Q (DFKCNQD1)        0.10       0.10 f
+  cordic_top_5/s_latch_reg[0][z][10]/D (DFKCNQD1)         0.00 *     0.10 f
+  data arrival time                                                  0.10
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_top_5/s_latch_reg[0][z][10]/CP (DFKCNQD1)        0.00       0.01 r
+  library hold time                                       0.02       0.03
+  data required time                                                 0.03
+  --------------------------------------------------------------------------
+  data required time                                                 0.03
+  data arrival time                                                 -0.10
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+  Startpoint: cordic_top_5/c_latch_reg[13][z][12]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cordic_top_5/s_latch_reg[0][z][12]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_top_5/c_latch_reg[13][z][12]/CP (DFKCNQD1)       0.00       0.00 r
+  cordic_top_5/c_latch_reg[13][z][12]/Q (DFKCNQD1)        0.10       0.10 f
+  cordic_top_5/s_latch_reg[0][z][12]/D (DFKCNQD1)         0.00 *     0.10 f
+  data arrival time                                                  0.10
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_top_5/s_latch_reg[0][z][12]/CP (DFKCNQD1)        0.00       0.01 r
+  library hold time                                       0.02       0.03
+  data required time                                                 0.03
+  --------------------------------------------------------------------------
+  data required time                                                 0.03
+  data arrival time                                                 -0.10
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+  Startpoint: cordic_top_5/s_latch_reg[0][z][4]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cordic_top_5/s_latch_reg[1][z][4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cordic_top_5/s_latch_reg[0][z][4]/CP (DFKCNQD1)         0.00       0.00 r
+  cordic_top_5/s_latch_reg[0][z][4]/Q (DFKCNQD1)          0.10       0.10 f
+  cordic_top_5/s_latch_reg[1][z][4]/D (DFKCNQD1)          0.00 *     0.10 f
+  data arrival time                                                  0.10
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.01       0.01
+  cordic_top_5/s_latch_reg[1][z][4]/CP (DFKCNQD1)         0.00       0.01 r
+  library hold time                                       0.02       0.03
+  data required time                                                 0.03
+  --------------------------------------------------------------------------
+  data required time                                                 0.03
+  data arrival time                                                 -0.10
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+1

@@ -1,0 +1,56 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 15:35:57 2024
+****************************************
+
+
+Library(s) Used:
+
+    tcbn65gplustc (File: /tools/pdk/designkits/tsmc/tsmc65gp/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/NLDM/tcbn65gplus_200a/tcbn65gplustc.db)
+
+
+Operating Conditions: NCCOM   Library: tcbn65gplustc
+Wire Load Model Mode: Inactive.
+
+
+Global Operating Voltage = 1    
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+cordic_wrapper_5                          0.987    4.507 1.22e+05    5.617 100.0
+  cordic_monitor_0 (signature_analyzer_DATA_WIDTH54) 5.70e-02    0.179 4.91e+03    0.241   4.3
+    misr_0 (misr_NUM_BITS54)           5.62e-02    0.164 4.76e+03    0.225   4.0
+  cordic_top_5 (cordic_top_5_NUM_MICRO_ROTATION12)    0.650    3.832 1.09e+05    4.591  81.7
+    cordic_stage[11].stage (cordic_stage_0) 3.58e-03 4.64e-03 5.67e+03 1.39e-02   0.2
+    cordic_stage[10].stage (cordic_stage_1) 3.93e-03 5.19e-03 5.17e+03 1.43e-02   0.3
+    cordic_stage[9].stage (cordic_stage_2) 4.30e-03 5.93e-03 5.19e+03 1.54e-02   0.3
+    cordic_stage[8].stage (cordic_stage_3) 5.97e-03 8.16e-03 5.13e+03 1.93e-02   0.3
+    cordic_stage[7].stage (cordic_stage_4) 7.26e-03 9.65e-03 5.10e+03 2.20e-02   0.4
+    cordic_stage[6].stage (cordic_stage_5) 9.00e-03 1.16e-02 5.25e+03 2.58e-02   0.5
+    cordic_stage[5].stage (cordic_stage_6) 8.84e-03 1.18e-02 5.00e+03 2.56e-02   0.5
+    cordic_stage[4].stage (cordic_stage_7) 2.20e-02 2.32e-02 7.48e+03 5.27e-02   0.9
+    cordic_stage[3].stage (cordic_stage_8) 1.43e-02 1.84e-02 5.74e+03 3.85e-02   0.7
+    cordic_stage[2].stage (cordic_stage_9) 1.58e-02 2.14e-02 5.67e+03 4.29e-02   0.8
+    cordic_stage[1].stage (cordic_stage_10) 1.94e-02 2.47e-02 5.68e+03 4.98e-02   0.9
+    cordic_stage[0].stage (cordic_stage_11) 1.72e-02 2.27e-02 5.53e+03 4.54e-02   0.8
+  cordic_driver_0 (pseudo_rand_num_gen_DATA_WIDTH49) 9.60e-02    0.394 4.79e+03    0.495   8.8
+    lfsr_0 (lfsr_NUM_BITS49)           9.56e-02    0.379 4.65e+03    0.480   8.5
+  async_rst_0 (async_reset)            1.11e-03 1.40e-02  102.420 1.52e-02   0.3
+1

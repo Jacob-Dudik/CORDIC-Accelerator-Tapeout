@@ -1,0 +1,1864 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : constraint
+        -all_violators
+        -verbose
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Sat Nov  2 17:12:17 2024
+****************************************
+
+
+    Net: cordic_top_5/n1758
+
+    max_transition         0.08
+  - Transition Time        0.10
+  ------------------------------
+    Slack                 -0.02  (VIOLATED)
+
+    List of pins on net "cordic_top_5/n1758" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/U716/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U1803/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U1631/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U1952/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/c_latch_reg[10][valid]/D
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U1847/A2
+                                0.08           0.10          -0.02  (VIOLATED)
+       PIN :   cordic_top_5/U925/Z
+                                0.08           0.10          -0.02  (VIOLATED)
+
+    Net: cordic_driver_0/lfsr_0/n6
+
+    max_transition         0.08
+  - Transition Time        0.09
+  ------------------------------
+    Slack                 -0.01  (VIOLATED)
+
+    List of pins on net "cordic_driver_0/lfsr_0/n6" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_driver_0/lfsr_0/U19/A3
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_driver_0/lfsr_0/U14/ZN
+                                0.08           0.09          -0.01  (VIOLATED)
+
+    Net: cordic_top_5/n1649
+
+    max_transition         0.08
+  - Transition Time        0.09
+  ------------------------------
+    Slack                 -0.01  (VIOLATED)
+
+    List of pins on net "cordic_top_5/n1649" with transition violations :
+   -----------------------------------------------------------------
+                             Required        Actual
+                            Transition     Transition       Slack
+   -----------------------------------------------------------------
+       PIN :   cordic_top_5/U1839/A2
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U958/S
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U1736/A2
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U1807/A2
+                                0.08           0.09          -0.01  (VIOLATED)
+       PIN :   cordic_top_5/U691/Z
+                                0.08           0.09          -0.01  (VIOLATED)
+
+    Net: cordic_top_5/cordic_stage[10].stage/n338
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[11].stage/n365
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/n1587
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_driver_0/lfsr_0/n16
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[8].stage/n711
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/n1728
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[11].stage/n322
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[7].stage/n601
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n673
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n72
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[3].stage/n332
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_monitor_0/n10
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/n364
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_driver_0/lfsr_0/n287
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: o_data[17]
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n648
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[1].stage/n735
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[4].stage/n718
+
+    max_transition         0.08
+  - Transition Time        0.08
+  ------------------------------
+    Slack                  0.00  (VIOLATED: increase significant digits)
+
+
+    Net: cordic_top_5/cordic_stage[2].stage/n769
+
+    max_fanout             6.00
+  - Fanout                14.00
+  ------------------------------
+    Slack                 -8.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[3].stage/n718
+
+    max_fanout             6.00
+  - Fanout                14.00
+  ------------------------------
+    Slack                 -8.00  (VIOLATED)
+
+
+    Net: n76
+
+    max_fanout             6.00
+  - Fanout                14.00
+  ------------------------------
+    Slack                 -8.00  (VIOLATED)
+
+
+    Net: cordic_monitor_0/misr_0/n268
+
+    max_fanout             6.00
+  - Fanout                12.00
+  ------------------------------
+    Slack                 -6.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[3].stage/n765
+
+    max_fanout             6.00
+  - Fanout                12.00
+  ------------------------------
+    Slack                 -6.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[11].stage/n706
+
+    max_fanout             6.00
+  - Fanout                12.00
+  ------------------------------
+    Slack                 -6.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[2].stage/n771
+
+    max_fanout             6.00
+  - Fanout                11.00
+  ------------------------------
+    Slack                 -5.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[6].stage/n165
+
+    max_fanout             6.00
+  - Fanout                11.00
+  ------------------------------
+    Slack                 -5.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[7].stage/n726
+
+    max_fanout             6.00
+  - Fanout                11.00
+  ------------------------------
+    Slack                 -5.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[1].stage/n707
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[5].stage/n683
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[6].stage/n706
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[7].stage/n195
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[10].stage/n725
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[11].stage/n115
+
+    max_fanout             6.00
+  - Fanout                10.00
+  ------------------------------
+    Slack                 -4.00  (VIOLATED)
+
+
+    Net: cordic_monitor_0/misr_0/n269
+
+    max_fanout             6.00
+  - Fanout                 9.00
+  ------------------------------
+    Slack                 -3.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[1].stage/n734
+
+    max_fanout             6.00
+  - Fanout                 9.00
+  ------------------------------
+    Slack                 -3.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[9].stage/n722
+
+    max_fanout             6.00
+  - Fanout                 9.00
+  ------------------------------
+    Slack                 -3.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[5].stage/n694
+
+    max_fanout             6.00
+  - Fanout                 8.00
+  ------------------------------
+    Slack                 -2.00  (VIOLATED)
+
+
+    Net: cordic_driver_0/lfsr_0/n364
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][1]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][2]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][4]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][1]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][2]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][4]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[2][y][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][2]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][2]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][4]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[3][y][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][4]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[4][y][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][1]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][3]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][4]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[5][z][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][5]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[6][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][y][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[7][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[8][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[9][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][y][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][y][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[10][y][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][x][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][x][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][10]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[11][y][15]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][x][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][x][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][x][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][x][16]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][6]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][7]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][8]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][9]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][11]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][12]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][13]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][14]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/c_latch[12][y][15]
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/cordic_stage[10].stage/n653
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Net: cordic_top_5/n1507
+
+    max_fanout             6.00
+  - Fanout                 7.00
+  ------------------------------
+    Slack                 -1.00  (VIOLATED)
+
+
+    Design: cordic_wrapper_5
+
+    max_leakage_power          0.00
+  - Current Leakage Power  133943.17
+  ----------------------------------
+    Slack                  -133943.17  (VIOLATED)
+
+
+    Net: o_sample_clk
+
+    multiport_net          0.00
+  - actual cost            1.00
+  ------------------------------
+    Violation             -1.00  (VIOLATED)
+
+
+1
